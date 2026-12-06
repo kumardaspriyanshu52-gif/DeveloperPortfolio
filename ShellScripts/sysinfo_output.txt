@@ -1,0 +1,24 @@
+========================================
+       SYSTEM INFORMATION REPORT
+========================================
+Name: Priyanshu Kumar Das
+Roll Number: Not provided
+Date: Sun Dec  6 14:15:06 UTC 2026
+
+CPU INFORMATION
+CPU Model:                               11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz
+Physical CPU Cores: 6
+
+MEMORY INFORMATION
+Total Memory: 7.6Gi
+Used Memory: 553Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+      1 systemd          0.0
+   1121 wsl-pro-service  0.0
+   1168 bash             0.0
+
+========================================
+Report generated successfully.
+========================================
